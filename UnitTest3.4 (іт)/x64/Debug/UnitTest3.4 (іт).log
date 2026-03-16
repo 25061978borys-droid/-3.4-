@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest3.4 (іт).cpp
+     Creating library D:\ПКР (командна робота)\№3.4 (іт)\№3.4(іт)\x64\Debug\UnitTest3.4 (іт).lib and object D:\ПКР (командна робота)\№3.4 (іт)\№3.4(іт)\x64\Debug\UnitTest3.4 (іт).exp
+LINK : warning LNK4232: name UnitTest3.4 (іт).dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest3.4 (іт).vcxproj -> D:\ПКР (командна робота)\№3.4 (іт)\№3.4(іт)\x64\Debug\UnitTest3.4 (іт).dll
